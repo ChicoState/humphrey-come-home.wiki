@@ -55,7 +55,7 @@ Must have streamlined integration with the camera so that Linda doesn't have to 
 
 
 
-Persona: Cole 
+Persona: Cole Dallos
 
 
 <img width="483" height="486" alt="Screenshot 2026-02-10 170805" src="https://github.com/user-attachments/assets/e1374dbc-0419-4690-b80d-f1eb69bc9fd7" />
