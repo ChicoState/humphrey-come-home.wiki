@@ -1,6 +1,8 @@
 Welcome to the humphrey-come-home wiki!
 
 Persona: Mrs. Palmer
+
+
 <img width="306" height="307" alt="Screenshot 2026-02-10 170513" src="https://github.com/user-attachments/assets/93c77ec8-5bf3-4b05-94f5-0166abf56a96" />
 
 Mrs. Palmer is 72 years old, and a retired accountant who likes walking her dog to Bidwell Park. She cares about her dog, Coco, who is a very good companion for outdoor activities. 
@@ -15,6 +17,8 @@ Allow users to upload pictures that would aid in finding their pets
 
 
 Persona: Ralph Lambert
+
+
 <img width="532" height="406" alt="Screenshot 2026-02-10 170632" src="https://github.com/user-attachments/assets/08795c98-e1cc-4318-81db-94ae3ea4a1b0" />
 
 33 years old
@@ -31,6 +35,8 @@ Fast download to post time, optimizing user experience so that people don't aban
 Push notifications for potential matches in order to give users hope
 
 Persona: Linda O'Leary
+
+
 <img width="965" height="644" alt="Screenshot 2026-02-10 170723" src="https://github.com/user-attachments/assets/7b72c2bf-bd49-44cf-87da-9c63727943be" />
 
 62 years old
@@ -50,6 +56,8 @@ Must have streamlined integration with the camera so that Linda doesn't have to 
 
 
 Persona: Cole 
+
+
 <img width="483" height="486" alt="Screenshot 2026-02-10 170805" src="https://github.com/user-attachments/assets/e1374dbc-0419-4690-b80d-f1eb69bc9fd7" />
 
 
