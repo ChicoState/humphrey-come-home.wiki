@@ -6,7 +6,7 @@
 
 ## UX Team Members
 
-* **[Eathan Tillman](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
+* **[Eathan Tillman](https://github.com/ChicoState/humphrey-come-home/blob/sketches/imgs/sketches/eathan_sketch.jpg)
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
