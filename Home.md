@@ -20,7 +20,8 @@ Welcome to the humphrey-come-home wiki!
 
 #Design Artifacts
 
-<img width="3960" height="2598" alt="image" src="https://github.com/user-attachments/assets/d4773b19-d577-47c5-a537-a9f996ae1fd8" />
+<img src="https://github.com/user-attachments/assets/d4773b19-d577-47c5-a537-a9f996ae1fd8" width="600">
+
 * The agreed final sketch for the UX Design image context:
 * We have tabs on the top at eye level making it easy for the user to see buttons such as create account, sign in, contact tech support, Are you a shelter, Are you a owner, Report lost pet, Report found pet.
 * Users do not need to create an account to access the site, the purpose for creating an account is to to get notifications for users such as if they get updates on their pet such as someone may have spotted them.
