@@ -3,7 +3,7 @@
 ## Introduction
 
 * Lost pet searches are stressful and slow because shelter and city pet websites are outdated, disorganized, and spread across multiple towns and can be challenging for both urban and rural people to find their lost dogs, because the whole problem is the info is scattered across different shelters/towns. 
-We are aiming to combine nearby shelters into one searchable site and use photo-based matching to show pets that look similar to your lost pet. Are goal for this interval of work is to get a basic foundation of are site done with a working homepage and server side database.
+We are aiming to combine nearby shelters into one searchable site and use photo-based matching to show pets that look similar to your lost pet. Our goal for this interval of work is to get a basic foundation of are site done with a working homepage and server side database.
 
 ## Methods
 
