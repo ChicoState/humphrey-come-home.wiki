@@ -40,7 +40,6 @@ The analysis performed in this phase clarified several key design priorities for
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
 - We are new to usability engineering.
 - Competitor selection was not 100% rigorous, but a quick search for what we are building.
 - User stories are from our own judgement, and not from real users.
