@@ -43,4 +43,6 @@ The analysis performed in this phase clarified several key design priorities for
 !!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
 - We are new to usability engineering.
 - Competitor selection was not 100% rigorous, but a quick search for what we are building.
-- Most user stories are from our own judgement, and not from real users.
+- User stories are from our own judgement, and not from real users.
+- Some competitors analyzed do not fully overlap with our proposed functionality.
+- We have no data from users other than ourselves. All data analysis is based on our assumptions as UX researchers.
