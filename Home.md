@@ -18,7 +18,7 @@ Welcome to the humphrey-come-home wiki!
 
 * The first sprint of the project focuses on developing the homepage and shelter search functionality, which forms the foundation for future features such as filtering, distance sorting, and photo-based pet matching.
 
-#Design Artifacts
+# Design Artifacts
 
 <img src="https://github.com/user-attachments/assets/d4773b19-d577-47c5-a537-a9f996ae1fd8" width="600">
 
