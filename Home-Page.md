@@ -6,7 +6,7 @@
 
 ## UX Team Members
 
-* [Eathan Tillman]()
+* [Eathan Tillman](https://github.com/ChicoState/ux-EathanT) - Main contributions: Introductions, Page designs, etc
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
