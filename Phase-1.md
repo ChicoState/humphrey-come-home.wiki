@@ -11,7 +11,25 @@ We are aiming to combine nearby shelters into one searchable site and use photo-
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+From our competitive analysis data, we can draw several observations.
+- Nearly every site is free, and competitors involving physical items are still very cheap. It would be a mistake to charge money upfront for our service.
+- Search features are often suboptimal. Sites had limited or unintuitive location based search. No competitors had image based search, which users would like to use to streamline their search experience.
+- Given the number of competitors, the space for finding lost pets is fragmented. Users would likely look for a service that can index all possible places their pet could appear on the internet.
+
+From our heuristic evaluation of Adopt-a-Pet.com, we found that it was very high quality, but still had some areas that could be improved.
+- There is no was to save individual pets for later review
+- Many shelters are not searched, leading to inaccurate results
+- Error messages were poor
+- County search was unavailable.
+- No "undo" function was present
+- Keyboard shortcuts were not present at all in the pet finder.
+These features could be implemented in our program in order to gain a competitive advantage.
+
+Our creation of personas and their scenarios gives us a direction in which to optimize the usability of our program.
+- Persona "Mrs. Palmer" is frustrated at the fragmentation of the information on the internet regarding missing pets, which should drive us toward defragmenting as much as possible.
+- Persona "Ralph Lambert" needs a quick solution to his missing pet, as he doesn't have the time to deal with solutions that are costly in time. This should lead us to optimize our UX for time to post and time to find.
+- Persona "Linda O'Leary" doesn't have much technical expertise, but still needs to find a pet's home. Our program needs to be as user friendly as possible, even to people who have no experience with technology.
+- Persona "Cole" needs to be able to quickly search through multiple shelters in neighboring cities. Our program should index as many shelters as possible.
 
 ## Conclusions
 
