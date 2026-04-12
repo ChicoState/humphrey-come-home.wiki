@@ -12,13 +12,17 @@ After the initial interaction, users are taken to a main menu that serves as the
 
 Scenario Interaction: 
 
-Mrs. Palmer, who is not very familiar with technology, begins by selecting the Resources button. This section provides step-by-step guidance and helpful information on how to use the interface, allowing her to better understand the platform. After reviewing the instructions, she proceeds to click the “Report Lost Pet” button. This takes her to a page where she can enter detailed information about her pet, including uploading an image and providing relevant identifying details. She hits the hamburger menu to go back to the key sections of the platform since she wants to click on the My Profile button to enable notifications so she can get updates in case her dog is found.
+Mrs. Palmer, who is not very familiar with technology, begins by selecting the Resources button. This section provides step-by-step guidance and helpful information on how to use the interface, allowing her to better understand the platform. After reviewing the instructions, she proceeds to click the “Report Lost” button. This takes her to a page where she can enter detailed information about her pet, including uploading an image and providing relevant identifying details. She hits the hamburger menu to go back to the key sections of the platform since she wants to click on the My Profile button to enable notifications so she can get updates in case her dog is found.
 
-After creating an account, Bill navigates to the main menu and selects the “Report Found Pet” button. Since he has discovered a golden retriever, this option allows him to provide detailed information about the pet and begin the reporting process.
+After creating an account, Bill navigates to the main menu and selects the “Report Found” button. Since he has discovered a golden retriever, this option allows him to provide detailed information about the pet and begin the reporting process.
 
 <img width="196" height="338" alt="Drop Down Page of the Hamburger Menu" src="https://github.com/user-attachments/assets/56a9c041-68d3-4081-969b-43b1ca67566e" />
 
 For users searching for a lost pet, the interface is designed to streamline the process by allowing them to input detailed information about their pet in one centralized location. This eliminates the need to manually contact shelters or search across multiple social media platforms. One key feature of this page is the ability to upload an image of the pet. The system uses a machine learning–based image matching algorithm to identify and display nearby pets with similar visual characteristics. In addition to image upload, users can provide specific details such as location (county, city, and search radius), as well as attributes including breed, color, gender, size, and age. Once this information is submitted, the platform generates a list of pets that closely match the given criteria, increasing the likelihood of successfully locating the lost pet.
+
+Scenario Interaction: 
+
+On the Report Lost Pet page, Mrs. Palmer uploads an image of her dog, Coco. She enters additional details, including the breed (golden retriever), gender (female), and size (large). For the location, she selects Butte County to account for the possibility that Coco may have traveled to nearby towns. After completing the form, she submits the information, which is then stored in the system’s database for matching and future updates.
 
 
 <img width="444" height="874" alt="Report Lost Pets Page" src="https://github.com/user-attachments/assets/53c4b984-86f2-433e-b07f-53889726e083" />
