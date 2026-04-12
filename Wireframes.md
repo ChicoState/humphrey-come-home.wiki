@@ -15,6 +15,8 @@ For users searching for a lost pet, the interface is designed to streamline the 
 
 <img width="402" height="874" alt="homepage" src="https://github.com/user-attachments/assets/75a76da1-6316-4e20-9145-39edaa6bf642" />
 
+For users who have found a lost pet, including individuals, shelters, or animal control officers, the interface provides a structured way to report and share information. Users can enter their contact details, along with the location where the pet was found or last seen. They can also specify the type of animal and upload an image of the pet. The uploaded information is stored in the system’s database, where it can be matched with existing reports of lost pets. If similar results are identified, such as pets with matching descriptions or images, the system can highlight these potential matches. This includes integrating updates from multiple sources and sites such as Facebook to improve the chances of identifying the pet. Users have the option to enable notifications, allowing them to receive alerts if new information becomes available or if a potential match is found. This feature helps connect individuals who have found a pet with those searching for one, increasing the likelihood of reuniting pets with their owners.
+
 
 <img width="402" height="1672" alt="Report Found Pets Page" src="https://github.com/user-attachments/assets/78ee9b7a-ef09-45e9-86dc-d6cc4b07f2b1" />
 
