@@ -8,6 +8,10 @@ When users first access the webpage, they are presented with the option to creat
 After the initial interaction, users are taken to a main menu that serves as the central navigation hub of the application. This menu can also be accessed at any time through the hamburger menu, allowing users to easily return to key sections of the platform. The menu provides clear options tailored to different user needs. Users can select a section for reporting a lost pet, or access a section for individuals or shelters to report found pets and share relevant information. There is also a “Recently Found Pets” feature, which allows users to view real-time updates from sources such as local shelters or animal control. Additional navigation options include a profile page, where users can manage and update their account information, and a resources section. The resources page provides technical support, guides for using the interface, explanations of features such as the image-based search, and information about nearby shelters.
 
 
+<img width="444" height="874" alt="Report Lost Pets Page" src="https://github.com/user-attachments/assets/53c4b984-86f2-433e-b07f-53889726e083" />
+
+
+
 <img width="402" height="874" alt="homepage" src="https://github.com/user-attachments/assets/75a76da1-6316-4e20-9145-39edaa6bf642" />
 
 
@@ -20,8 +24,6 @@ After the initial interaction, users are taken to a main menu that serves as the
 <img width="402" height="874" alt="Map Page" src="https://github.com/user-attachments/assets/c116686a-6c75-4853-84c9-f865a36695ef" />
 
 
-
-<img width="444" height="874" alt="Report Lost Pets Page" src="https://github.com/user-attachments/assets/53c4b984-86f2-433e-b07f-53889726e083" />
 
 
 
