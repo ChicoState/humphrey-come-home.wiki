@@ -2,7 +2,7 @@
 
 # Humphrey Come Home
 
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+Humphrey Come Home is a web-based platform designed to help people locate their lost pets through fast search tools and real-time connections. The platform also allows individuals and shelters to report found pets, share information, and notify users through live updates. Key features include image-based matching powered by machine learning, location-based search, and a grid-based map to help track and predict where a lost pet may be.
 
 ## UX Team Members
 
