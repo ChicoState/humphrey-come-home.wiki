@@ -7,7 +7,7 @@
 ## UX Team Members
 
 * [Eathan Tillman](https://github.com/ChicoState/ux-EathanT) - Main contributions: Introductions, Page designs, etc
-* **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
+* [Angelina Gonzalez](https://chicostate.github.io/ux-amgonzalez18/) - Main contributions: Initial Sketches, Wireframes, heuristic evaluation, Conclusions of both Phase 1 and Phase 2 report, Methods section for Phase 1 report, Wrote Cole Persona and Scenario
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
