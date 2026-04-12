@@ -1,13 +1,20 @@
 When users first access the webpage, they are presented with the option to create an account or continue browsing without signing in. The design prioritizes accessibility by allowing users to immediately explore the platform without requiring an account. Creating an account is optional but provides additional benefits, such as receiving notifications for important updates, including messages, live alerts when a pet is found, and communication with individuals or shelters reporting found pets. Users can sign in quickly using third-party options such as Google, Facebook, or GitHub, making the process convenient and reducing friction.
 
 Scenario Interaction: 
-Mrs. Palmer Lost her Golden Retriever Coco. When Mrs. Palmer first accesses the platform, she is presented with the option to create an account or continue browsing. Because she wants to receive updates if her dog is found, she chooses to create an account. She signs in using a simple method (such as Google), which minimizes effort and supports ease of use for a non-technical user. She also enables notifications so she can get updates in case her dog is found.
+
+Mrs. Palmer Lost her Golden Retriever Coco. When Mrs. Palmer first accesses the platform, she is presented with the option to create an account or continue browsing. Because she wants to receive updates if her dog is found, she chooses to create an account. She signs in using a simple method (such as Google), which minimizes effort and supports ease of use for a non-technical user.
 
 Bill, an animal control officer for the city of Oroville, comes across a golden retriever wandering along the road. Recognizing that the dog may be lost, he decides to create an account on the platform so he can quickly report the found pet and receive updates. He also enables notifications so that he can be alerted if a potential owner match is identified. This allows the owner to contact him directly, helping ensure the dog can be returned as quickly as possible.
 
 <img width="402" height="874" alt="Signup Page" src="https://github.com/user-attachments/assets/e83c993d-888e-4991-8126-f9c04bc0d5cf" />
 
 After the initial interaction, users are taken to a main menu that serves as the central navigation hub of the application. This menu can also be accessed at any time through the hamburger menu, allowing users to easily return to key sections of the platform. The menu provides clear options tailored to different user needs. Users can select a section for reporting a lost pet, or access a section for individuals or shelters to report found pets and share relevant information. There is also a “Recently Found Pets” feature, which allows users to view real-time updates from sources such as local shelters or animal control. Additional navigation options include a profile page, where users can manage and update their account information, and a resources section. The resources page provides technical support, guides for using the interface, explanations of features such as the image-based search, and information about nearby shelters.
+
+Scenario Interaction: 
+
+Mrs. Palmer, who is not very familiar with technology, begins by selecting the Resources button. This section provides step-by-step guidance and helpful information on how to use the interface, allowing her to better understand the platform. After reviewing the instructions, she proceeds to click the “Report Lost Pet” button. This takes her to a page where she can enter detailed information about her pet, including uploading an image and providing relevant identifying details. She hits the hamburger menu to go back to the key sections of the platform since she wants to click on the My Profile button to enable notifications so she can get updates in case her dog is found.
+
+After creating an account, Bill navigates to the main menu and selects the “Report Found Pet” button. Since he has discovered a golden retriever, this option allows him to provide detailed information about the pet and begin the reporting process.
 
 <img width="196" height="338" alt="Drop Down Page of the Hamburger Menu" src="https://github.com/user-attachments/assets/56a9c041-68d3-4081-969b-43b1ca67566e" />
 
