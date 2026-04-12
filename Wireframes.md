@@ -20,12 +20,10 @@ For users who have found a lost pet, including individuals, shelters, or animal 
 
 <img width="402" height="1672" alt="Report Found Pets Page" src="https://github.com/user-attachments/assets/78ee9b7a-ef09-45e9-86dc-d6cc4b07f2b1" />
 
+The final page focuses on presenting the search results in a way that is fast, clear, and efficient for the user. After the machine learning model processes the input data, users are shown a results interface that highlights the most relevant matches. A key feature of this page is a grid-based map that displays the most likely locations where the lost pet may be, based on the information provided by the user. In addition to the map, the system displays images of pets that closely match the uploaded photo and provided details. Each result may include a similarity score, location information, and relevant contact details, such as the shelter or individual who reported the pet. The platform may also incorporate additional data from external sources, such as recent sightings or posts from other platforms, to provide users with more comprehensive and up-to-date information. 
 
 
 <img width="402" height="874" alt="Map Page" src="https://github.com/user-attachments/assets/c116686a-6c75-4853-84c9-f865a36695ef" />
-
-
-
 
 
 
