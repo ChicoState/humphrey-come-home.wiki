@@ -43,6 +43,10 @@ On the Report Found Pet page, Bill uploads an image of the golden retriever and 
 
 The final page focuses on presenting the search results in a way that is fast, clear, and efficient for the user. After the machine learning model processes the input data, users are shown a results interface that highlights the most relevant matches. A key feature of this page is a grid-based map that displays the most likely locations where the lost pet may be, based on the information provided by the user. In addition to the map, the system displays images of pets that closely match the uploaded photo and provided details. Each result may include a similarity score, location information, and relevant contact details, such as the shelter or individual who reported the pet. The platform may also incorporate additional data from external sources, such as recent sightings or posts from other platforms, to provide users with more comprehensive and up-to-date information. 
 
+Scenario Interaction: 
+
+After submitting her pet’s information, Mrs. Palmer is directed to the “Found Pets Near You” page. This page displays a grid-based map highlighting nearby locations, including Oroville, CA, along with images of dogs that closely match Coco, some with match accuracies of around 90%. Mrs. Palmer notices a dog on the map located in Oroville that closely resembles Coco. She selects the icon and views additional details, including the shelter information and contact details provided by Bill. She then proceeds to contact Bill directly to confirm whether the dog is Coco. As a result, Bill receives a notification through the platform indicating that a potential owner has reached out regarding the found pet.
+
 
 <img width="402" height="874" alt="Map Page" src="https://github.com/user-attachments/assets/c116686a-6c75-4853-84c9-f865a36695ef" />
 
