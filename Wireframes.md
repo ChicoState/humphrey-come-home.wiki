@@ -1,5 +1,6 @@
 <img width="402" height="874" alt="Signup Page" src="https://github.com/user-attachments/assets/e83c993d-888e-4991-8126-f9c04bc0d5cf" />
 
+
 <img width="402" height="874" alt="homepage" src="https://github.com/user-attachments/assets/75a76da1-6316-4e20-9145-39edaa6bf642" />
 
 <img width="196" height="338" alt="Drop Down Page of the Hamburger Menu" src="https://github.com/user-attachments/assets/56a9c041-68d3-4081-969b-43b1ca67566e" />
