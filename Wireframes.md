@@ -14,8 +14,7 @@ After the initial interaction, users are taken to a main menu that serves as the
 
 <img width="402" height="874" alt="homepage" src="https://github.com/user-attachments/assets/75a76da1-6316-4e20-9145-39edaa6bf642" />
 
-
-
+For users searching for a lost pet, the interface is designed to streamline the process by allowing them to input detailed information about their pet in one centralized location. This eliminates the need to manually contact shelters or search across multiple social media platforms. One key feature of this page is the ability to upload an image of the pet. The system uses a machine learning–based image matching algorithm to identify and display nearby pets with similar visual characteristics. In addition to image upload, users can provide specific details such as location (county, city, and search radius), as well as attributes including breed, color, gender, size, and age. Once this information is submitted, the platform generates a list of pets that closely match the given criteria, increasing the likelihood of successfully locating the lost pet.
 
 <img width="402" height="1672" alt="Report Found Pets Page" src="https://github.com/user-attachments/assets/78ee9b7a-ef09-45e9-86dc-d6cc4b07f2b1" />
 
