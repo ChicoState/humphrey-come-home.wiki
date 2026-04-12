@@ -3,14 +3,12 @@
 When users first access the webpage, they are presented with the option to create an account or continue browsing without signing in. The design prioritizes accessibility by allowing users to immediately explore the platform without requiring an account. Creating an account is optional but provides additional benefits, such as receiving notifications for important updates, including messages, live alerts when a pet is found, and communication with individuals or shelters reporting found pets. Users can sign in quickly using third-party options such as Google, Facebook, or GitHub, making the process convenient and reducing friction.
 
 
+<img width="196" height="338" alt="Drop Down Page of the Hamburger Menu" src="https://github.com/user-attachments/assets/56a9c041-68d3-4081-969b-43b1ca67566e" />
+
 
 
 <img width="402" height="874" alt="homepage" src="https://github.com/user-attachments/assets/75a76da1-6316-4e20-9145-39edaa6bf642" />
 
-
-
-
-<img width="196" height="338" alt="Drop Down Page of the Hamburger Menu" src="https://github.com/user-attachments/assets/56a9c041-68d3-4081-969b-43b1ca67566e" />
 
 
 
