@@ -50,10 +50,7 @@
     - Distance sorting
     - Photo-based pet matching
 
-
-!!!Put phase I Executive Summary here!!!
-
-[Full phase I report](phaseI/)
+[Full phase I report](https://github.com/ChicoState/humphrey-come-home/wiki/Phase-1)
 
 # Phase II: Refining interaction and designing wireframes
 
