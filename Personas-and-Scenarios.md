@@ -1,5 +1,13 @@
 Welcome to the humphrey-come-home wiki!
 
+Persona: Bill City Animal Control
+
+
+<img width="744" height="1122" alt="image" src="https://github.com/user-attachments/assets/f835f61f-7c5c-47a2-829a-5061ef4bf800" />
+
+Bill is a 42-year-old animal control officer for the city of Oroville. He has been working in this role for over 10 years and is passionate about helping animals and the community. While on duty, Bill discovers a golden retriever wandering along the road wearing a collar. However, the collar only includes the dog’s name and does not provide any contact information for the owner. Due to limited capacity at the local shelter, Bill can only hold the dog for 24 hours before transferring it to the county’s larger facility. Given this time constraint, Bill needs an efficient way to identify and contact the dog’s owner as quickly as possible.
+
+
 Persona: Mrs. Palmer
 
 
