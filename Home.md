@@ -8,7 +8,7 @@ Humphrey Come Home is a web-based platform designed to help people locate their 
 
 * [Eathan Tillman](https://github.com/ChicoState/ux-EathanT) - Main contributions: Introductions, Page designs, etc
 * [Angelina Gonzalez](https://github.com/ChicoState/ux-amgonzalez18) - Main contributions: Initial Sketches, Wireframes, heuristic evaluation, Conclusions of both Phase 1 and Phase 2 report, Methods section for Phase 1 report, Wrote Cole Persona and Scenario
-* **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+* [George Akai](https://github.com/ChicoState/ux-georgeakai) - Main contributions: Wireframes, heuristic evaluation, Methods and Conclusion for Phase I, and Executive Summary and Methods for Phase II
 
 # User-Centered Design Artifacts
 
@@ -56,7 +56,11 @@ Humphrey Come Home is a web-based platform designed to help people locate their 
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+In collaboration with the Software Engineering team, the User Experience team developed a high-fidelity web application prototype for Humphrey Come Home.
+- **Informal feedback** provided us with UX improvements that would make the homepage contain filters to help quickly find a pet.
+- **Cognitive Walkthroughs** highlighted some wireframe pages which users were unable to know the next flow of the web application and a missing feature to upload a pet’s picture. 
+- We created and modified **wireframes** to reflect the extra pages that will help users’ ability to navigate the web application effectively and make them have higher fidelity.
+
 
 [Full phase II report](phaseII/)
 
