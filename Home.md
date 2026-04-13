@@ -6,9 +6,9 @@ Humphrey Come Home is a web-based platform designed to help people locate their 
 
 ## UX Team Members
 
-* [Eathan Tillman](https://github.com/ChicoState/ux-EathanT) - Main contributions: Introductions, Page designs, etc
-* [Angelina Gonzalez](https://github.com/ChicoState/ux-amgonzalez18) - Main contributions: Initial Sketches, Wireframes, heuristic evaluation, Conclusions of both Phase 1 and Phase 2 report, Methods section for Phase 1 report, Wrote Cole Persona and Scenario, Wrote Bill Persona and Scenario, added descriptions of wireframes 
-* [George Akai](https://github.com/ChicoState/ux-georgeakai) - Main contributions: Wireframes, heuristic evaluation, Methods and Conclusion for Phase I, and Executive Summary and Methods for Phase II
+* [Eathan Tillman](https://github.com/ChicoState/ux-EathanT) - Main contributions: Introduction Phase 1 report, Page designs, etc
+* [Angelina Gonzalez](https://github.com/ChicoState/ux-amgonzalez18) - Main contributions: Initial Sketches, Wireframes, heuristic evaluation, Conclusions of both Phase 1 and Phase 2 report, Introduction Phase 2 report, Methods section for Phase 1 report, Wrote Cole Persona and Scenario, Wrote Bill Persona and Scenario, added descriptions of wireframes 
+* [George Akai](https://github.com/ChicoState/ux-georgeakai) - Main contributions: Wireframes, heuristic evaluation, Methods for Phase I, and Executive Summary and Methods for Phase II
 
 # User-Centered Design Artifacts
 
