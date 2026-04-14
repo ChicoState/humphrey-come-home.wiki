@@ -14,7 +14,7 @@ Humphrey Come Home is a web-based platform designed to help people locate their 
 
 * [Personas and Scenarios](https://github.com/ChicoState/humphrey-come-home/wiki/Personas-and-Scenarios)
 * [Sketches and Diagrams](https://github.com/ChicoState/humphrey-come-home/wiki/Sketches-and-Diagrams)
-* [Wireframes](https://github.com/ChicoState/humphrey-come-home/wiki/Wireframes) - in development
+* [Wireframes](https://github.com/ChicoState/humphrey-come-home/wiki/Wireframes)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
