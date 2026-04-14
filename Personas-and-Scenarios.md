@@ -1,6 +1,6 @@
 Welcome to the humphrey-come-home wiki!
 
-## Personas
+### Personas:
 
 Persona: Bill City Animal Control
 
@@ -34,7 +34,7 @@ Persona: Linda O'Leary
 Linda is a 62-year-old retiree who previously worked at an animal shelter for over 20 years. Although she has extensive experience with animals, she is not comfortable using modern technology and prefers simple tools. One day, she finds a lost dog with a name tag but no visible owner nearby. She wants to help return the dog but is unsure how to use online tools effectively. Linda needs a platform that is intuitive, easy to navigate, and allows her to quickly report a found pet without dealing with complex steps or technical barriers. Her goals are to use a simple and intuitive interface, quickly report found pets, and upload images without technical difficulty.
 
 
-## Scenarios
+### Scenarios:
 
 ### Mrs. Palmer – Searching for Coco
 
