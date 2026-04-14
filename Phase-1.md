@@ -38,8 +38,6 @@ The system should also allow users to report where a pet was last seen by markin
 
 ## Caveats
 
-- We are new to usability engineering.
-- Competitor selection was not 100% rigorous, but a quick search for what we are building.
-- User stories are from our own judgement, and not from real users.
-- Some competitors analyzed do not fully overlap with our proposed functionality.
-- We have no data from users other than ourselves. All data analysis is based on our assumptions as UX researchers.
+## Caveats
+
+While the findings from this phase provide useful direction for our design, several limitations should be considered. As a team, we are still developing our experience in usability engineering, which may influence how we interpret results and apply design decisions. Additionally, our selection of competitors was based on a quick search rather than a fully rigorous or systematic analysis, meaning some relevant platforms may not have been included. The user stories and personas developed in this phase are based on our own judgment and assumptions rather than data collected from real users, which may limit how accurately they reflect actual user needs and behaviors. Furthermore, some of the competitors analyzed do not fully overlap with the functionality we are proposing, which may affect the validity of direct comparisons. Overall, we did not collect data from real users, and our analysis is based primarily on our assumptions as UX researchers. These limitations highlight the need for future testing with real users and more comprehensive research methods.
