@@ -60,6 +60,7 @@ In collaboration with the Software Engineering team, the User Experience team de
 - **Informal feedback** provided us with UX improvements that would make the homepage contain filters to help quickly find a pet.
 - **Cognitive Walkthroughs** highlighted some wireframe pages which users were unable to know the next flow of the web application and a missing feature to upload a pet’s picture. 
 - We created and modified **wireframes** to reflect the extra pages that will help users’ ability to navigate the web application effectively and make them have higher fidelity.
+- We modified and added a user Persona and Scenario for user who wish to report a found pet.
 
 
 [Full phase II report](phaseII/)
