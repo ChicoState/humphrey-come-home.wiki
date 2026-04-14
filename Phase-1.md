@@ -19,25 +19,11 @@ The final research method used was the creation of personas and scenarios. Perso
 
 ## Findings
 
-From our competitive analysis data, we can draw several observations.
-- Nearly every site is free, and competitors involving physical items are still very cheap. It would be a mistake to charge money upfront for our service.
-- Search features are often suboptimal. Sites had limited or unintuitive location based search. No competitors had image based search, which users would like to use to streamline their search experience.
-- Given the number of competitors, the space for finding lost pets is fragmented. Users would likely look for a service that can index all possible places their pet could appear on the internet.
+From our competitive analysis, several key observations were identified. Many existing platforms for finding lost pets are free to use, and even services involving physical items tend to be relatively low cost. This suggests that charging users upfront for our platform would likely discourage adoption. Additionally, we found that search features across competitor websites are often limited or unintuitive, particularly when it comes to location-based searches. None of the competitors analyzed offered image-based search functionality, which presents a significant opportunity to improve the user experience by streamlining how users locate pets. Another important finding is that the current ecosystem for lost pet searches is highly fragmented, requiring users to navigate multiple platforms. This indicates a strong need for a centralized system that can aggregate and index information from various sources.
 
-From our heuristic evaluation of Adopt-a-Pet.com, we found that it was very high quality, but still had some areas that could be improved.
-- There is no was to save individual pets for later review
-- Many shelters are not searched, leading to inaccurate results
-- Error messages were poor
-- County search was unavailable.
-- No "undo" function was present
-- Keyboard shortcuts were not present at all in the pet finder.
-These features could be implemented in our program in order to gain a competitive advantage.
+From our heuristic evaluation of Adopt-a-Pet.com, we found that while the platform is high quality overall, there are still several usability issues that could be improved. For example, users are not able to save individual pets for later review, which limits their ability to revisit potential matches. The platform also does not search across all shelters, which can lead to incomplete or inaccurate results. Additionally, error messages are unclear and do not effectively guide users when issues occur. Other missing features include county-based search options, an undo function, and keyboard shortcuts, all of which could enhance usability. Addressing these gaps in our own design would allow us to gain a competitive advantage.
 
-Our creation of personas and their scenarios gives us a direction in which to optimize the usability of our program.
-- Persona "Mrs. Palmer" is frustrated at the fragmentation of the information on the internet regarding missing pets, which should drive us toward defragmenting as much as possible.
-- Persona "Ralph Lambert" needs a quick solution to his missing pet, as he doesn't have the time to deal with solutions that are costly in time. This should lead us to optimize our UX for time to post and time to find.
-- Persona "Linda O'Leary" doesn't have much technical expertise, but still needs to find a pet's home. Our program needs to be as user friendly as possible, even to people who have no experience with technology.
-- Persona "Cole" needs to be able to quickly search through multiple shelters in neighboring cities. Our program should index as many shelters as possible.
+Our personas and scenarios further provided insight into user needs and helped guide our design decisions. For example, Mrs. Palmer’s frustration with fragmented information highlights the importance of creating a centralized platform that consolidates data from multiple sources. Ralph Lambert’s limited availability emphasizes the need for a fast and efficient system that minimizes the time required to post and search for pets. Linda O’Leary’s lack of technical experience demonstrates the importance of designing an interface that is simple, intuitive, and accessible to all users. Finally, Cole’s need to search across multiple cities reinforces the importance of indexing a wide range of shelters and locations to support comprehensive search capabilities.
 
 ## Conclusions
 
