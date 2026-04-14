@@ -1,11 +1,13 @@
 Welcome to the humphrey-come-home wiki!
 
+## Personas
+
 Persona: Bill City Animal Control
 
 
 <img width="306" height="306" alt="image" src="https://github.com/user-attachments/assets/f835f61f-7c5c-47a2-829a-5061ef4bf800" />
 
-Bill is a 42-year-old animal control officer for the city of Oroville. He has been working in this role for over 10 years and is passionate about helping animals and the community. While on duty, Bill discovers a golden retriever wandering along the road wearing a collar. However, the collar only includes the dog’s name and does not provide any contact information for the owner. Due to limited capacity at the local shelter, Bill can only hold the dog for 24 hours before transferring it to the county’s larger facility. Given this time constraint, Bill needs an efficient way to identify and contact the dog’s owner as quickly as possible.
+Bill is a 42-year-old animal control officer for the city of Oroville who has been working in this role for over 10 years. He is passionate about helping animals and serving his community. His job often requires him to respond quickly to situations involving lost or abandoned pets. Recently, while on duty, Bill came across a golden retriever wandering along the road wearing a collar that only displayed the dog’s name and no contact information. Due to limited space at the local shelter, Bill can only hold the dog for 24 hours before transferring it to the county’s larger facility. Because of this time constraint, Bill needs a fast and efficient way to report the found pet, identify the owner, and receive updates so the dog can be returned as quickly as possible. His goals are to quickly report found pets, efficiently identify and contact owners, and receive real-time notifications when a match is found.
 
 
 Persona: Mrs. Palmer
@@ -13,15 +15,8 @@ Persona: Mrs. Palmer
 
 <img width="306" height="307" alt="Screenshot 2026-02-10 170513" src="https://github.com/user-attachments/assets/93c77ec8-5bf3-4b05-94f5-0166abf56a96" />
 
-Mrs. Palmer is 72 years old, and a retired accountant who likes walking her dog to Bidwell Park. She cares about her dog, Coco, who is a very good companion for outdoor activities. 
 
-Scenario: City Shelters Search
-Coco went missing a few days ago, and Mrs. Palmer had not yet found Coco even though she contacted several shelters in the City. Mrs. Palmer has looked in a few scattered websites that show nearby animal shelters but it is a daunting task jumping from one site to another. In Mrs. Palmer’s words, “I wish there was a site that brings together all the pictures of found dogs, and would give us updates when they are found, where, and the address where they are housed.”
-
-Goals
-A centralized website that has information about rescued pets all over a county.
-Have a user turn on notifications for found pets
-Allow users to upload pictures that would aid in finding their pets
+Mrs. Palmer is a 72-year-old retired accountant who enjoys walking her dog, Coco, at Bidwell Park. Coco is an important companion in her daily life, especially for outdoor activities, and losing her would be emotionally distressing. Mrs. Palmer is not very familiar with modern technology and often finds it difficult to navigate complex websites or applications. She values simplicity and clarity when using digital tools. When Coco goes missing, Mrs. Palmer becomes overwhelmed by the process of searching across multiple shelter websites and social media platforms. She needs a centralized, easy-to-use system that allows her to quickly search for her pet, receive updates, and be notified if a match is found. Her goals are to find her lost dog quickly, receive timely updates and notifications, and use a simple and easy-to-understand interface.
 
 
 Persona: Ralph Lambert
@@ -29,56 +24,39 @@ Persona: Ralph Lambert
 
 <img width="532" height="406" alt="Screenshot 2026-02-10 170632" src="https://github.com/user-attachments/assets/08795c98-e1cc-4318-81db-94ae3ea4a1b0" />
 
-33 years old
-Construction Supervisor
-B.A. in construction management
-Ralph spends most of his time at work in order to provide for his family. He has an 8 year old daughter that he loves, but he doesn't have much time to spend with her due to his career focus. He recently got her a pet cat, which his daughter adores. Losing the cat would be devastating for her, and Ralph won't be able to enjoy time with his family if she is emotionally distraught.
-
-Scenario: Cat got out
-One day, Ralph comes home to see his daughter crying. "Daddy, Thimble is gone!!" she shouts. Ralph doesn't know what to do, this cat means everything to her. He scrambles to the computer and does research into finding lost pets, desperate to find the animal as fast as possible. He makes posts on several top search result websites, facebook groups, and apps. He doesn't have a lot of time to put into this, so speed is essential.
-
-Goals:
-SEO so people can find the service quickly and easily
-Fast download to post time, optimizing user experience so that people don't abandon ship and try a different service
-Push notifications for potential matches in order to give users hope
+Ralph is a 33-year-old construction supervisor who spends most of his time working to support his family. He has an 8-year-old daughter who recently received a pet cat that she deeply loves. Due to his demanding schedule, Ralph has limited time to dedicate to searching for a lost pet. When the cat goes missing, he becomes stressed and urgently looks for a solution that allows him to quickly post information and search for updates without navigating multiple platforms. Ralph values speed, efficiency, and a system that minimizes the time required to find results. His goals are to quickly post and search for lost pets, use a fast and efficient system, and receive updates on potential matches with minimal effort.
 
 Persona: Linda O'Leary
 
 
 <img width="965" height="644" alt="Screenshot 2026-02-10 170723" src="https://github.com/user-attachments/assets/7b72c2bf-bd49-44cf-87da-9c63727943be" />
 
-62 years old
-Retired
-Worked in an animal shelter for 20 years
-Linda is retired now, but still remains active by walking her dog bright and early every morning. She loves animals more than anything, and spends her time observing nature. She is distrustful of technology and refuses to use her phone for more than calling her friends.
-
-Scenario: Found dog with tag
-One day, Linda finds a dog running up to her with no obvious owner. The dog has a name tag, so it's clearly lost, but there's no one around. Years of experience have taught her that the animal shelters aren't likely to find the owner, so she decides to take the dog in and try to find the owner herself. She isn't sure where to look, but knows that her phone can download all sorts of useful programs, so she figures there might be a way to easily solve the issue using technology.
-
-Goals:
-Must be snappy and download quickly so Linda doesn't get frustrated
-Must have an easy to use interface, even for people with no tech experience
-Must have streamlined integration with the camera so that Linda doesn't have to deal with image files
+Linda is a 62-year-old retiree who previously worked at an animal shelter for over 20 years. Although she has extensive experience with animals, she is not comfortable using modern technology and prefers simple tools. One day, she finds a lost dog with a name tag but no visible owner nearby. She wants to help return the dog but is unsure how to use online tools effectively. Linda needs a platform that is intuitive, easy to navigate, and allows her to quickly report a found pet without dealing with complex steps or technical barriers. Her goals are to use a simple and intuitive interface, quickly report found pets, and upload images without technical difficulty.
 
 
+## Scenarios
 
+### Mrs. Palmer – Searching for Coco
 
-Persona: Cole Dallos
+Coco went missing a few days ago, and Mrs. Palmer has not been able to find her, even after contacting several local shelters. She searches online and finds multiple websites that list found pets, but the information is scattered and difficult to navigate. She becomes frustrated switching between platforms and worries that she might miss important updates. In her words, she wishes there was a single website that could bring together all found pet information, display images, provide locations, and notify her when a match is found. She turns to Humphrey Come Home in hopes of finding a more efficient and centralized solution.
 
+---
 
-<img width="483" height="486" alt="Screenshot 2026-02-10 170805" src="https://github.com/user-attachments/assets/e1374dbc-0419-4690-b80d-f1eb69bc9fd7" />
+### Bill – Reporting a Found Dog
 
+While on duty, Bill finds a golden retriever wandering along the road with no clear owner nearby. The dog has a collar with only a name, making it difficult to identify who it belongs to. Due to limited shelter capacity, Bill knows he only has a short window to find the owner before transferring the dog to another facility. He needs a quick and reliable way to report the dog, upload its image, and connect with potential owners who may be searching for their lost pet.
 
-26 year old male, from Sanger CA, 
+---
 
-High School teacher and masters student, bachelors in Chemistry 
+### Ralph – Urgent Search for Lost Cat
 
-Cole works a lot balancing his full time teaching job as a chemistry teacher and finishing his masters at Fresno State with night classes, so as a result he is gone a lot at home and often leaves his dog Dewey alone at home. He comes home late from work and his night classes. He spends most of his free time on weekends with Dewey. Dewey had a dog door he likes to go in the backyard, but the fence has a hole in it for him to go through. Cole comes home late from work and finds his beloved dog is gone and he has work and classes the next day with a full schedule. He also lives in a small town with smaller towns nearby and a big city in Fresno. “I get overwhelmed because there are so many places he could be and I do not have much time from work.”
+Ralph comes home to find his daughter crying because their cat is missing. With limited time due to his work schedule, he quickly searches online and posts on multiple platforms, including social media and pet-finding websites. However, the process is time-consuming and inefficient. Ralph needs a faster and more streamlined solution that allows him to post information and receive updates in one place.
 
-Goals:
-Get help right away with limited time
-Fast search for those with busy schedules
-Time efficient product
+---
 
-Scenario: Cole limited time fast search with multiple cities
-Because Cole has a tight schedule it is hard for him to keep in contact with all the nearby shelters in all  nearby towns and a big city. His small town shelter is at full capacity so it is possible Dewey might have been taken to a different location. He is curious if there is a fast website that can help him search for a dog of his type that gives updates on all nearby towns and city shelters. 
+### Linda – Reporting a Found Pet with Limited Tech Experience
+
+While walking her dog, Linda comes across a lost dog with no owner nearby. Although she wants to help, she is hesitant to use technology due to her limited experience. She hopes to find a simple and easy-to-use platform that allows her to report the dog and upload a picture without confusion. She needs clear guidance and a straightforward interface to complete the task successfully.
+
+---
+
