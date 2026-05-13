@@ -9,4 +9,4 @@ Our team conducted user tests where we gathered information from users (n=6) abo
 
 # Conclusion
 
-## Caveats
+# Caveats
