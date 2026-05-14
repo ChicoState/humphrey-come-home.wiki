@@ -16,10 +16,19 @@ adding additional details. Then Hit Publish Found Pet Report.
 - **Task 3:** Try using the search bar by entering in as much or little information as you would like such as address, city, zip, near me, or even add a photo to see nearby lost pets or nearby shelters. Within the search results you may add more fields such as species, shelters, and distance.
 
 #### Prototype and Competitor Website
-We used two sites (one prototype and adopt-a-pet.com) to carry out the tasks outlined above. Here is a link to the Figma prototype that the users used. [Prototype](https://github.com/ChicoState/humphrey-come-home/wiki/Prototype-%E2%80%90-Figma)
+We used two sites (one prototype and adopt-a-pet.com) to carry out the tasks outlined above. Here is a link to the Figma prototype that the users used [Prototype](https://github.com/ChicoState/humphrey-come-home/wiki/Prototype-%E2%80%90-Figma). 
+
+Here is the competitor website also used in the test [Adopt-A-Pet.com](https://www.adoptapet.com/).
+
+In addition, my teammates used a working live prototype website to undertake the user test and here is the link to it [Humphrey Come Home Web App](https://humphrey-come-home.netlify.app/).
 
 # Findings
 
 # Conclusion
 
 # Caveats
+One of the challenges we faced was to get a large number of participants since we only had a few students sign up for our group. Therefore, the findings we got were not as varied as we would have hoped to get.
+
+Another caveat to our user tests was that the tests were performed by users who are students from our class and therefore they already have knowledge of the purpose of the user tests.
+
+Finally, all the participants are technologically savvy. This does not represent the majority of our users who might be unfamiliar with technical user designs. The ideal user test participants would be a variety of people with different technical know-how so that we can get unique feedback about our application.
