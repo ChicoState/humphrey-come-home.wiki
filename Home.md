@@ -68,7 +68,7 @@ In collaboration with the Software Engineering team, the User Experience team de
 # Phase III: Prototypes and User Testing
 
 **Executive Summary**
-
-!!!Put phase II Executive Summary here!!!
+The Usability Engineering team carried out user tests to get feedback from users participating in the test on our prototype versus our top competitors.
+- **User Tests* were conducted by our team where we were able to get feedback about how easy or difficult or how satisfying or dissatisfying it was to use our prototype against our competitor's website.
 
 [Full phase III report](phaseIII/)
