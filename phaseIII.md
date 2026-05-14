@@ -16,7 +16,7 @@ adding additional details. Then Hit Publish Found Pet Report.
 - **Task 3:** Try using the search bar by entering in as much or little information as you would like such as address, city, zip, near me, or even add a photo to see nearby lost pets or nearby shelters. Within the search results you may add more fields such as species, shelters, and distance.
 
 #### Prototype and Competitor Website
-We used two sites (one prototype and adopt-a-pet.com) to carry out the tasks outlined above. Here is a link to the Figma prototype that the users used.
+We used two sites (one prototype and adopt-a-pet.com) to carry out the tasks outlined above. Here is a link to the Figma prototype that the users used. [Prototype](https://github.com/ChicoState/humphrey-come-home/wiki/Prototype-%E2%80%90-Figma)
 
 # Findings
 
