@@ -68,7 +68,11 @@ In collaboration with the Software Engineering team, the User Experience team de
 # Phase III: Prototypes and User Testing
 
 **Executive Summary**
+
 The Usability Engineering team carried out user tests to get feedback from users participating in the test on our prototype versus our top competitors.
-- **User Tests** were conducted by our team where we were able to get feedback about how easy or difficult or how satisfying or dissatisfying it was to use our prototype against our competitor's website.
+- **User Tests** were conducted where we were able to get feedback about how easy or difficult or how satisfying or dissatisfying it was to use our prototype against our competitor's website.
+- The **think-aloud method** was used to give us the user's thought process while doing the tasks given.
+- Users were given three scenarios where each one had a different task to accomplish a certain goal. 
+- All personally identifiable information was stripped from the findings to uphold confidentiality of the participants.
 
 [Full phase III report](phaseIII/)
