@@ -24,8 +24,24 @@ Here is the competitor website also used in the test [Adopt-A-Pet.com](https://w
 In addition, my teammates used a working live prototype website to undertake the user test and here is the link to it [Humphrey Come Home Web App](https://humphrey-come-home.netlify.app/).
 
 # Findings
+Our test users consistently scored completing tasks in our prototype similarly to the same tasks in a potential competitor, Adopt-A-Pet. Both sites had different small issues, and neither was perfect.
+
+In both applications, users were able to successfully complete all tasks with relative ease, except when asked to do a task specific to our prototype, which Adopt-A-Pet does not implement functionality for.
+
+Users consistently came up with pet chips as their go-to option for finding the owner of a lost pet or searching for their own pet. It's clear that pet chips are very important to pet owners, and it would be worth looking into integrating some sort of pet chip functionality into our prototype.
+
+One user mentioned popups and ads being a nuisance in Adopt-A-Pet. This is a good place for us to improve on the existing software in the field.
+
+The raw data can be found here.
+https://docs.google.com/spreadsheets/d/1ksVWyrrBrBe9iFYzyYPQ_K2gDSXFFpRKccVCdrzzZzM
 
 # Conclusion
+
+Our prototype compares favorably with the existing competitor software in terms of usability. This puts us in a good position to be competitive with the industry and keep users on board.
+
+This testing also revealed a number of small things that could be improved to streamline the task processes. Mitigating these small issues could put us ahead of the competition as far as UX goes.
+
+The tests did not reveal any major flaws with our design, which can be taken as a good thing. That means that users are not likely to get hopelessly stuck to the point where they can't complete what the set out to do. This is a green flag for the direction we've taken the design of the prototype.
 
 # Caveats
 One of the challenges we faced was to get a large number of participants since we only had a few students sign up for our group. Therefore, the findings we got were not as varied as we would have hoped to get.
