@@ -39,7 +39,9 @@ https://docs.google.com/spreadsheets/d/1ksVWyrrBrBe9iFYzyYPQ_K2gDSXFFpRKccVCdrzz
 
 Our prototype compares favorably with the existing competitor software in terms of usability. This puts us in a good position to be competitive with the industry and keep users on board.
 
-This testing also revealed a number of small things that could be improved to streamline the task processes. Mitigating these small issues could put us ahead of the competition as far as UX goes.
+This testing also revealed a number of small things that could be improved to streamline the task processes. This includes allowing the user to search for longer ranges, making optional fields optional, and making sure the user can edit any search settings after searching. Mitigating these small issues could put us ahead of the competition as far as UX goes.
+
+Allowing the user to easily find information about specific pets on mouse over, similar to Adopt-A-Pet, may increase usability of the pet search interface.
 
 The tests did not reveal any major flaws with our design, which can be taken as a good thing. That means that users are not likely to get hopelessly stuck to the point where they can't complete what the set out to do. This is a green flag for the direction we've taken the design of the prototype.
 
