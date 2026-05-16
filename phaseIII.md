@@ -1,4 +1,5 @@
 # Introduction
+Losing one's pet or finding a lost pet can put a lot of pressure on a person, and that pressure is only exacerbated if the programs used to resolve the problem don't function in an expected way or are missing expected features. Therefore, it is imperative we make sure that friction is minimized among real users. This phase, we focused on testing the usability of Humphrey Come Home through human subject testing. Getting feedback from real people who haven't seen our program before can give us much better insight into the actual usability of our program compared to a heuristic analysis, which amounts to a best effort guess. Though these people are still not actual users, they were asked to play the role of someone who had found or lost a pet and would be using Humphrey Come Home because of it, which brings their feedback more in line with what a real user would give.
 
 # Methods
 ### User Tests
